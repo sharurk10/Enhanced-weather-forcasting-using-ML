@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Aurangabad",
+        "region": "Maharashtra",
+        "country": "India",
+        "lat": 19.8833,
+        "lon": 75.3333,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663507,
+        "localtime": "2025-02-27 19:08"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 32.3,
+        "temp_f": 90.1,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 4.3,
+        "wind_kph": 6.8,
+        "wind_degree": 115,
+        "wind_dir": "ESE",
+        "pressure_mb": 1014.0,
+        "pressure_in": 29.94,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 21,
+        "cloud": 0,
+        "feelslike_c": 30.1,
+        "feelslike_f": 86.2,
+        "windchill_c": 28.3,
+        "windchill_f": 82.9,
+        "heatindex_c": 26.3,
+        "heatindex_f": 79.3,
+        "dewpoint_c": 1.2,
+        "dewpoint_f": 34.1,
+        "vis_km": 6.0,
+        "vis_miles": 3.0,
+        "uv": 0.0,
+        "gust_mph": 8.9,
+        "gust_kph": 14.4
+    }
+}

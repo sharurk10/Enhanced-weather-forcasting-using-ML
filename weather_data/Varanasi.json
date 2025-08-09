@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Varanasi",
+        "region": "Uttar Pradesh",
+        "country": "India",
+        "lat": 25.3333,
+        "lon": 83.0,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663645,
+        "localtime": "2025-02-27 19:10"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 24.8,
+        "temp_f": 76.7,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 5.1,
+        "wind_kph": 8.3,
+        "wind_degree": 355,
+        "wind_dir": "N",
+        "pressure_mb": 1013.0,
+        "pressure_in": 29.9,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 26,
+        "cloud": 15,
+        "feelslike_c": 24.3,
+        "feelslike_f": 75.7,
+        "windchill_c": 24.8,
+        "windchill_f": 76.7,
+        "heatindex_c": 24.3,
+        "heatindex_f": 75.7,
+        "dewpoint_c": 4.1,
+        "dewpoint_f": 39.3,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 10.8,
+        "gust_kph": 17.4
+    }
+}

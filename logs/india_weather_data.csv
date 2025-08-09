@@ -1,0 +1,77 @@
+City,Temperature (°C),Humidity (%),Weather Condition,Wind Speed (kph)
+Delhi,0.5,96,Sunny,9.7
+Mumbai,31.2,43,Overcast,16.9
+Bangalore,28.3,35,Sunny,16.9
+Chennai,29.2,70,Mist,20.9
+Pune,30.7,20,Sunny,10.1
+Ahmedabad,34.1,20,Overcast,18.0
+Lucknow,26.4,51,Mist,10.8
+Jaipur,26.4,48,Mist,15.5
+Kanpur,27.4,25,Clear,13.0
+Supaul,23.1,28,Clear,4.3
+Vadodara,35.3,17,Sunny,17.3
+Indore,30.1,38,Sunny,9.7
+Pimpri,30.0,20,Sunny,9.4
+Patna,26.1,48,Mist,7.9
+Madurai,34.1,44,Partly cloudy,22.7
+Jamshedpur,31.1,38,Mist,7.2
+Meerut,23.7,35,Partly Cloudy,18.7
+Jabalpur,28.2,35,Clear,3.6
+Virar,26.1,39,Sunny,7.6
+Najafgarh,22.0,53,Mist,5.8
+Amritsar,17.1,94,Mist,14.8
+Gwalior,29.1,18,Partly Cloudy,9.4
+Jodhpur,29.7,15,Partly Cloudy,13.3
+Raipur,28.9,16,Clear,5.8
+Kota Bharu,27.3,84,Partly cloudy,10.8
+Bhayandar,31.2,43,Overcast,16.9
+Loni,25.9,28,Clear,10.8
+Salt Lake City,-1.9,74,Clear,4.3
+Muzaffarpur,23.6,26,Clear,6.5
+New Delhi,26.1,26,Partly Cloudy,8.3
+Puducherry,26.2,76,Clear,24.5
+Shimla,10.1,91,Light rain,11.2
+Puri,27.0,70,Mist,23.8
+Chandannagar,28.1,51,Mist,4.0
+Mazra,25.4,28,Sunny,6.5
+Krishnanagar,25.9,32,Clear,4.0
+Jahangirpur,24.6,33,Clear,5.4
+Balasore,24.9,66,Clear,14.8
+Yelahanka,28.4,33,Sunny,16.6
+Dam Dam,28.1,51,Mist,4.7
+Madhavaram,29.2,70,Mist,20.2
+Abbigeri,30.5,23,Sunny,14.8
+Baj Baj,28.1,51,Mist,3.6
+Garhi Yasin,28.6,27,Partly Cloudy,9.0
+Nerkunram,29.2,70,Mist,18.4
+Sijua,26.5,18,Clear,6.8
+Manali,-5.8,98,Moderate or heavy snow in area with thunder,10.8
+Chakapara,28.1,51,Mist,4.7
+Madipakkam,29.2,70,Mist,20.5
+Sabalpur,15.4,92,Light rain shower,20.2
+Salua,25.9,23,Sunny,3.6
+Chik,-6.8,67,Overcast,8.3
+Chinnasekkadu,29.2,70,Mist,20.2
+Nagtala,28.1,51,Mist,4.0
+Pakri,26.7,20,Sunny,5.8
+Theri Zabti Bhuran,21.2,55,Overcast,7.9
+Mahuli,25.1,28,Clear,9.0
+Kot,8.4,71,Sunny,3.6
+Hoseynabad-E Mirchi,-5.4,68,Sunny,17.3
+Sondekoppa,28.3,35,Sunny,16.9
+Babura,32.1,10,Sunny,17.3
+Nanmangalam,29.2,70,Mist,20.5
+Taliganja,28.1,51,Mist,4.0
+Belgharia,26.4,24,Sunny,5.8
+Simli,20.3,50,Partly Cloudy,17.6
+Devanandapur,28.1,51,Mist,3.6
+Tribeni,19.3,38,Clear,3.6
+Nathupur,20.3,50,Partly Cloudy,13.3
+Fushe Alija,1.3,74,Patchy rain nearby,7.2
+Saino,23.1,35,Clear,3.6
+Shekhpura,25.5,30,Clear,12.2
+Andheri,31.2,43,Overcast,16.9
+Kola Kola,33.8,9,Sunny,25.6
+Gyan Zadran,2.5,79,Moderate or heavy snow showers,15.5
+Santoshpur,28.1,51,Mist,4.3
+Harna,30.0,17,Partly Cloudy,11.5

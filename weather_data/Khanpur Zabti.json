@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Khanpur",
+        "region": "",
+        "country": "Bangladesh",
+        "lat": 23.6167,
+        "lon": 90.5,
+        "tz_id": "Asia/Dhaka",
+        "localtime_epoch": 1740663670,
+        "localtime": "2025-02-27 19:41"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:30",
+        "temp_c": 25.3,
+        "temp_f": 77.6,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 6.0,
+        "wind_kph": 9.7,
+        "wind_degree": 300,
+        "wind_dir": "WNW",
+        "pressure_mb": 1012.0,
+        "pressure_in": 29.89,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 25,
+        "cloud": 0,
+        "feelslike_c": 24.5,
+        "feelslike_f": 76.1,
+        "windchill_c": 25.3,
+        "windchill_f": 77.6,
+        "heatindex_c": 24.5,
+        "heatindex_f": 76.1,
+        "dewpoint_c": 3.9,
+        "dewpoint_f": 39.0,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 12.7,
+        "gust_kph": 20.4
+    }
+}

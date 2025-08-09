@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Dhanbad",
+        "region": "Jharkhand",
+        "country": "India",
+        "lat": 23.8,
+        "lon": 86.45,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740664014,
+        "localtime": "2025-02-27 19:16"
+    },
+    "current": {
+        "last_updated_epoch": 1740663900,
+        "last_updated": "2025-02-27 19:15",
+        "temp_c": 26.0,
+        "temp_f": 78.7,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 3.6,
+        "wind_kph": 5.8,
+        "wind_degree": 5,
+        "wind_dir": "N",
+        "pressure_mb": 1013.0,
+        "pressure_in": 29.91,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 19,
+        "cloud": 0,
+        "feelslike_c": 24.5,
+        "feelslike_f": 76.0,
+        "windchill_c": 26.0,
+        "windchill_f": 78.7,
+        "heatindex_c": 24.5,
+        "heatindex_f": 76.0,
+        "dewpoint_c": 0.4,
+        "dewpoint_f": 32.7,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 7.5,
+        "gust_kph": 12.1
+    }
+}

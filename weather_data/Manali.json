@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Manali",
+        "region": "Himachal Pradesh",
+        "country": "India",
+        "lat": 32.267,
+        "lon": 77.167,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663659,
+        "localtime": "2025-02-27 19:10"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": -5.9,
+        "temp_f": 21.3,
+        "is_day": 0,
+        "condition": {
+            "text": "Heavy snow",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/338.png",
+            "code": 1225
+        },
+        "wind_mph": 6.7,
+        "wind_kph": 10.8,
+        "wind_degree": 189,
+        "wind_dir": "S",
+        "pressure_mb": 1018.0,
+        "pressure_in": 30.06,
+        "precip_mm": 4.21,
+        "precip_in": 0.17,
+        "humidity": 98,
+        "cloud": 100,
+        "feelslike_c": -10.7,
+        "feelslike_f": 12.8,
+        "windchill_c": -10.7,
+        "windchill_f": 12.8,
+        "heatindex_c": -5.9,
+        "heatindex_f": 21.3,
+        "dewpoint_c": -6.2,
+        "dewpoint_f": 20.8,
+        "vis_km": 2.0,
+        "vis_miles": 1.0,
+        "uv": 0.0,
+        "gust_mph": 9.9,
+        "gust_kph": 15.9
+    }
+}

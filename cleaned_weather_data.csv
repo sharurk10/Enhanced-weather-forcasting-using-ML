@@ -1,0 +1,126 @@
+city,region,country,temperature,humidity,wind_speed,last_updated
+Abbigeri,Karnataka,India,30.5,23,14.8,2025-02-27 18:45
+Agra,Uttar Pradesh,India,27.5,23,11.2,2025-02-27 18:45
+Ahmedabad,Gujarat,India,33.4,23,18.0,2025-02-27 18:45
+Alawalpur,Punjab,India,14.6,95,12.6,2025-02-27 18:45
+Aligarh,Uttar Pradesh,India,25.7,27,10.8,2025-02-27 18:45
+Fushe Alija,Diber,Albania,1.2,75,7.2,2025-02-27 14:15
+Ambattur,Tamil Nadu,India,28.2,74,17.3,2025-02-27 18:45
+Amritsar,Punjab,India,17.1,94,17.6,2025-02-27 19:00
+Andheri,Maharashtra,India,31.3,41,16.9,2025-02-27 18:45
+Aurangabad,Maharashtra,India,32.3,21,6.8,2025-02-27 19:00
+Babura,Jigawa,Nigeria,33.1,9,16.2,2025-02-27 14:15
+Bagalur,Tamil Nadu,India,27.0,39,15.5,2025-02-27 18:45
+Baj Baj,West Bengal,India,28.3,51,3.6,2025-02-27 18:45
+Balasore,Orissa,India,24.9,66,14.8,2025-02-27 18:45
+Bali,North Sumatra,Indonesia,27.3,78,18.0,2025-02-27 20:15
+Bangalore,Karnataka,India,27.0,39,16.9,2025-02-27 18:45
+Bansbaria,West Bengal,India,28.3,51,3.6,2025-02-27 18:45
+Barakpur,West Bengal,India,28.3,51,5.0,2025-02-27 18:45
+Bauria,Lanch'khut'is Raioni,Georgia,-3.1,87,7.2,2025-02-27 17:15
+Belgharia,,Bangladesh,24.9,24,5.4,2025-02-27 19:15
+Jahangirpur,,Bangladesh,22.7,36,10.4,2025-02-27 19:15
+Bhatpara,West Bengal,India,28.3,51,4.3,2025-02-27 18:45
+Bhayandar,Maharashtra,India,31.3,41,16.9,2025-02-27 18:45
+Bhopal,Madhya Pradesh,India,30.2,21,10.4,2025-02-27 18:45
+Bilaspur,Chhattisgarh,India,27.4,18,5.4,2025-02-27 18:45
+Chakapara,West Bengal,India,28.3,51,4.7,2025-02-27 18:45
+Chandannagar,West Bengal,India,28.3,51,4.0,2025-02-27 18:45
+Chandigarh,Chandigarh,India,15.0,75,12.6,2025-02-27 18:45
+Chennai,Tamil Nadu,India,28.2,74,20.9,2025-02-27 18:45
+Chik Banavar,Karnataka,India,27.0,39,16.6,2025-02-27 18:45
+Chinnasekkadu,Tamil Nadu,India,28.2,74,20.2,2025-02-27 18:45
+Dam Dam,West Bengal,India,28.3,51,4.7,2025-02-27 18:45
+Delhi,Ontario,Canada,0.5,96,6.1,2025-02-27 08:30
+Devanandapur,West Bengal,India,28.3,51,3.6,2025-02-27 18:45
+Dhanbad,Jharkhand,India,26.9,18,5.0,2025-02-27 18:45
+Faridabad,Haryana,India,25.9,26,9.4,2025-02-27 18:45
+Garhi Yasin,Sindh,Pakistan,27.0,31,7.6,2025-02-27 18:15
+Ghaziabad,Uttar Pradesh,India,22.3,53,10.8,2025-02-27 18:45
+Bulu Gundur,North Sumatra,Indonesia,27.2,94,4.0,2025-02-27 20:30
+Guwahati,Assam,India,23.2,61,5.4,2025-02-27 18:45
+Gwalior,Madhya Pradesh,India,29.1,18,9.4,2025-02-27 18:45
+Gyan Zadran,Paktika,Afghanistan,2.5,79,15.5,2025-02-27 17:45
+Haldwani,Uttarakhand,India,19.6,44,10.8,2025-02-27 18:45
+Haora Nij,,Bangladesh,24.6,33,9.4,2025-02-27 19:15
+Hariladih,Jharkhand,India,27.1,18,5.0,2025-02-27 18:45
+Harna,Rajasthan,India,28.5,18,11.9,2025-02-27 19:00
+Hyderabad,Telangana,India,28.1,42,12.6,2025-02-27 18:45
+Indore,Madhya Pradesh,India,29.3,37,9.7,2025-02-27 18:45
+Jabalpur,Madhya Pradesh,India,27.4,39,3.6,2025-02-27 18:45
+Jaipur,Rajasthan,India,25.2,51,15.5,2025-02-27 18:45
+Jalhalli,Karnataka,India,27.0,39,16.9,2025-02-27 18:45
+Jamshedpur,Jharkhand,India,31.1,38,7.2,2025-02-27 18:45
+Jodhpur,Rajasthan,India,29.0,14,15.1,2025-02-27 19:00
+Kalyan,Maharashtra,India,31.3,41,14.8,2025-02-27 18:45
+Kankuria,,Bangladesh,23.9,30,5.8,2025-02-27 19:15
+Kanpur,Uttar Pradesh,India,27.4,25,13.0,2025-02-27 18:45
+Kedihati,West Bengal,India,28.3,51,5.0,2025-02-27 18:45
+Kendraparha,Orissa,India,25.3,67,19.1,2025-02-27 18:45
+Khanpur,,Bangladesh,25.3,25,9.7,2025-02-27 19:15
+Kolkata,West Bengal,India,28.3,51,4.3,2025-02-27 18:45
+Kota Bharu,Kelantan,Malaysia,26.2,89,10.8,2025-02-27 21:15
+Krishnanagar,West Bengal,India,25.9,32,4.0,2025-02-27 18:45
+Kukatpalli,Andhra Pradesh,India,28.1,42,13.0,2025-02-27 18:45
+Loni,Uttar Pradesh,India,25.9,28,10.8,2025-02-27 18:45
+Lucknow,Uttar Pradesh,India,25.1,54,10.8,2025-02-27 18:45
+Ludhiana,Punjab,India,14.6,94,9.0,2025-02-27 18:45
+Madhavaram,Tamil Nadu,India,28.2,74,20.2,2025-02-27 18:45
+Madipakkam,Tamil Nadu,India,28.2,74,20.5,2025-02-27 18:45
+Madurai,Tamil Nadu,India,32.2,49,21.6,2025-02-27 19:00
+Mahuli,Uttar Pradesh,India,25.1,28,9.0,2025-02-27 18:45
+Manali,Himachal Pradesh,India,-5.8,98,10.8,2025-02-27 18:45
+Meerut,Uttar Pradesh,India,23.7,35,18.7,2025-02-27 18:45
+Hoseynabad-E Mirchi,Kordestan,Iran,-5.4,68,17.3,2025-02-27 16:45
+Mirzapur,Uttar Pradesh,India,26.5,23,10.1,2025-02-27 18:45
+Mumbai,Maharashtra,India,31.3,41,16.9,2025-02-27 18:45
+Muzaffarpur,Bihar,India,23.6,26,6.5,2025-02-27 18:45
+Nagpur,Maharashtra,India,30.3,24,3.6,2025-02-27 18:45
+Nagtala,West Bengal,India,28.3,51,4.0,2025-02-27 18:45
+Najafgarh,Delhi,India,22.3,53,13.0,2025-02-27 19:00
+Nangloi Jat,Delhi,India,22.3,53,6.8,2025-02-27 18:45
+Nanmangalam,Tamil Nadu,India,28.2,74,20.5,2025-02-27 18:45
+Narayanpur,,Bangladesh,23.5,30,8.3,2025-02-27 19:15
+Nasik,Maharashtra,India,29.3,21,6.8,2025-02-27 18:45
+Nathupur,Uttarakhand,India,20.3,50,13.3,2025-02-27 18:45
+Nerkunram,Tamil Nadu,India,28.2,74,18.4,2025-02-27 18:45
+New Delhi,Delhi,India,26.1,26,8.3,2025-02-27 18:45
+Pakri,,Bangladesh,24.8,21,6.5,2025-02-27 19:15
+Pallavaram,Tamil Nadu,India,28.2,74,20.5,2025-02-27 18:45
+Patna,Bihar,India,26.1,51,7.9,2025-02-27 18:45
+Pimpri,Maharashtra,India,30.0,20,9.4,2025-02-27 18:45
+Puducherry,Puducherry,India,26.2,76,24.5,2025-02-27 18:45
+Pune,Maharashtra,India,30.7,20,10.1,2025-02-27 18:45
+Puri,Orissa,India,27.0,70,23.8,2025-02-27 18:45
+Raipur,Chhattisgarh,India,28.9,16,5.8,2025-02-27 18:45
+Rajkot,Gujarat,India,32.1,20,19.4,2025-02-27 18:45
+Ranchi,Jharkhand,India,22.4,41,13.0,2025-02-27 18:45
+Sabalpur,Punjab,Pakistan,14.7,96,20.2,2025-02-27 18:15
+Saino,Chin State,Myanmar,23.1,35,3.6,2025-02-27 19:45
+Salt Lake City,Utah,United States of America,-0.9,69,4.7,2025-02-27 06:15
+Salua,,Bangladesh,24.5,24,3.6,2025-02-27 19:15
+Santoshpur,West Bengal,India,28.3,51,7.6,2025-02-27 19:00
+Secunderabad,Andhra Pradesh,India,28.1,42,13.0,2025-02-27 18:45
+Shekhpura,,Bangladesh,24.2,31,11.9,2025-02-27 19:15
+Shimla,Himachal Pradesh,India,10.1,91,11.2,2025-02-27 18:45
+Shrirampur,West Bengal,India,28.3,51,3.6,2025-02-27 19:00
+Sijua,Jharkhand,India,26.5,18,6.8,2025-02-27 18:45
+Simli,Uttarakhand,India,20.3,50,17.6,2025-02-27 18:45
+Sondekoppa,Karnataka,India,27.0,39,16.9,2025-02-27 18:45
+Srinagar,Jammu and Kashmir,India,4.3,96,5.0,2025-02-27 18:45
+Sultanpur,,Bangladesh,24.0,31,6.1,2025-02-27 19:15
+Sultanpur,Uttar Pradesh,India,26.5,24,10.8,2025-02-27 18:45
+Supaul,Bihar,India,23.1,28,4.3,2025-02-27 18:45
+Surat,Gujarat,India,28.7,43,14.0,2025-02-27 18:45
+Taliganja,West Bengal,India,28.3,51,4.0,2025-02-27 18:45
+Thanesar,Haryana,India,19.6,51,17.3,2025-02-27 18:45
+Tiruvottiyur,Tamil Nadu,India,28.2,74,19.1,2025-02-27 19:00
+Titagarh,West Bengal,India,28.3,51,5.0,2025-02-27 18:45
+Tribeni,,Nepal,18.7,40,4.3,2025-02-27 19:00
+Vadodara,Gujarat,India,35.3,17,17.3,2025-02-27 18:45
+Varanasi,Uttar Pradesh,India,26.4,23,9.0,2025-02-27 18:45
+Virar,Benguela,Angola,26.4,39,6.8,2025-02-27 14:15
+Vijayavada,Andhra Pradesh,India,28.3,66,22.0,2025-02-27 18:45
+Vishakhapatnam,Andhra Pradesh,India,26.8,64,16.6,2025-02-27 18:45
+Yelahanka,Karnataka,India,28.0,33,16.6,2025-02-27 18:45
+Zeyadah Kot,West Bengal,India,28.3,51,5.4,2025-02-27 19:00

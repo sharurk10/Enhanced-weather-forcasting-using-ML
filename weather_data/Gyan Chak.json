@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Gyan Zadran",
+        "region": "Paktika",
+        "country": "Afghanistan",
+        "lat": 32.9633,
+        "lon": 69.3733,
+        "tz_id": "Asia/Kabul",
+        "localtime_epoch": 1740663687,
+        "localtime": "2025-02-27 18:11"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 18:00",
+        "temp_c": 1.9,
+        "temp_f": 35.5,
+        "is_day": 0,
+        "condition": {
+            "text": "Light snow showers",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/368.png",
+            "code": 1255
+        },
+        "wind_mph": 9.2,
+        "wind_kph": 14.8,
+        "wind_degree": 219,
+        "wind_dir": "SW",
+        "pressure_mb": 1014.0,
+        "pressure_in": 29.94,
+        "precip_mm": 0.04,
+        "precip_in": 0.0,
+        "humidity": 85,
+        "cloud": 83,
+        "feelslike_c": -2.0,
+        "feelslike_f": 28.4,
+        "windchill_c": -2.0,
+        "windchill_f": 28.4,
+        "heatindex_c": 1.9,
+        "heatindex_f": 35.5,
+        "dewpoint_c": -0.4,
+        "dewpoint_f": 31.3,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 13.1,
+        "gust_kph": 21.0
+    }
+}

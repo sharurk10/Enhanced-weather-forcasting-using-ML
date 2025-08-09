@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Surat",
+        "region": "Gujarat",
+        "country": "India",
+        "lat": 20.9667,
+        "lon": 72.9,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740664003,
+        "localtime": "2025-02-27 19:16"
+    },
+    "current": {
+        "last_updated_epoch": 1740663900,
+        "last_updated": "2025-02-27 19:15",
+        "temp_c": 27.8,
+        "temp_f": 82.0,
+        "is_day": 0,
+        "condition": {
+            "text": "Overcast",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/122.png",
+            "code": 1009
+        },
+        "wind_mph": 7.2,
+        "wind_kph": 11.5,
+        "wind_degree": 267,
+        "wind_dir": "W",
+        "pressure_mb": 1011.0,
+        "pressure_in": 29.86,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 47,
+        "cloud": 94,
+        "feelslike_c": 28.2,
+        "feelslike_f": 82.7,
+        "windchill_c": 27.8,
+        "windchill_f": 82.0,
+        "heatindex_c": 28.2,
+        "heatindex_f": 82.7,
+        "dewpoint_c": 15.3,
+        "dewpoint_f": 59.5,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 15.0,
+        "gust_kph": 24.2
+    }
+}

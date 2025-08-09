@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Hariladih",
+        "region": "Jharkhand",
+        "country": "India",
+        "lat": 23.7333,
+        "lon": 86.4,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663667,
+        "localtime": "2025-02-27 19:11"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 26.2,
+        "temp_f": 79.1,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 3.6,
+        "wind_kph": 5.8,
+        "wind_degree": 6,
+        "wind_dir": "N",
+        "pressure_mb": 1013.0,
+        "pressure_in": 29.91,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 19,
+        "cloud": 0,
+        "feelslike_c": 24.6,
+        "feelslike_f": 76.3,
+        "windchill_c": 26.2,
+        "windchill_f": 79.1,
+        "heatindex_c": 24.6,
+        "heatindex_f": 76.3,
+        "dewpoint_c": 0.6,
+        "dewpoint_f": 33.0,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 7.5,
+        "gust_kph": 12.1
+    }
+}

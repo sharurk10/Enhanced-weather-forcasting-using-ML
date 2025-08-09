@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Hoseynabad-E Mirchi",
+        "region": "Kordestan",
+        "country": "Iran",
+        "lat": 36.1603,
+        "lon": 47.7757,
+        "tz_id": "Asia/Tehran",
+        "localtime_epoch": 1740663541,
+        "localtime": "2025-02-27 17:09"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 17:00",
+        "temp_c": -7.1,
+        "temp_f": 19.3,
+        "is_day": 1,
+        "condition": {
+            "text": "Sunny",
+            "icon": "//cdn.weatherapi.com/weather/64x64/day/113.png",
+            "code": 1000
+        },
+        "wind_mph": 8.1,
+        "wind_kph": 13.0,
+        "wind_degree": 277,
+        "wind_dir": "W",
+        "pressure_mb": 1025.0,
+        "pressure_in": 30.27,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 75,
+        "cloud": 8,
+        "feelslike_c": -12.6,
+        "feelslike_f": 9.3,
+        "windchill_c": -12.6,
+        "windchill_f": 9.3,
+        "heatindex_c": -7.1,
+        "heatindex_f": 19.3,
+        "dewpoint_c": -10.8,
+        "dewpoint_f": 12.7,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 15.9,
+        "gust_kph": 25.7
+    }
+}

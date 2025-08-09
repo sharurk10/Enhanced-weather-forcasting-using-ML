@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Kota Bharu",
+        "region": "Kelantan",
+        "country": "Malaysia",
+        "lat": 6.1333,
+        "lon": 102.25,
+        "tz_id": "Asia/Kuala_Lumpur",
+        "localtime_epoch": 1740663268,
+        "localtime": "2025-02-27 21:34"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 21:30",
+        "temp_c": 26.1,
+        "temp_f": 79.0,
+        "is_day": 0,
+        "condition": {
+            "text": "Light rain",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/296.png",
+            "code": 1183
+        },
+        "wind_mph": 6.7,
+        "wind_kph": 10.8,
+        "wind_degree": 100,
+        "wind_dir": "E",
+        "pressure_mb": 1012.0,
+        "pressure_in": 29.88,
+        "precip_mm": 0.04,
+        "precip_in": 0.0,
+        "humidity": 89,
+        "cloud": 50,
+        "feelslike_c": 29.8,
+        "feelslike_f": 85.6,
+        "windchill_c": 24.5,
+        "windchill_f": 76.2,
+        "heatindex_c": 27.1,
+        "heatindex_f": 80.7,
+        "dewpoint_c": 22.9,
+        "dewpoint_f": 73.2,
+        "vis_km": 9.0,
+        "vis_miles": 5.0,
+        "uv": 0.0,
+        "gust_mph": 11.6,
+        "gust_kph": 18.6
+    }
+}

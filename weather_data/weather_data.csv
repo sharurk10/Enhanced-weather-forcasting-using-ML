@@ -1,0 +1,126 @@
+City,Temperature (°C),Humidity (%),Condition,Wind Speed (km/h)
+Delhi,1.8,91,Sunny,13.3
+Mumbai,30.2,38,Overcast,7.9
+Kolkata,25.2,69,Mist,10.8
+Bangalore,23.2,61,Clear,21.6
+Chennai,28.0,74,Mist,15.8
+Hyderabad,26.4,54,Clear,5.8
+Pune,25.1,36,Clear,10.4
+Ahmedabad,29.2,40,Overcast,11.5
+Surat,26.3,55,Clear,3.6
+Lucknow,21.2,73,Mist,10.4
+Jaipur,22.3,69,Mist,7.6
+Kanpur,23.1,30,Partly Cloudy,11.2
+Mirzapur,22.0,30,Clear,7.6
+Nagpur,26.1,32,Mist,3.6
+Ghaziabad,20.2,68,Mist,11.5
+Supaul,20.5,33,Clear,5.4
+Vadodara,30.4,25,Clear,11.2
+Rajkot,25.9,37,Clear,17.3
+Vishakhapatnam,26.0,62,Clear,4.0
+Indore,26.4,45,Mist,3.6
+Thane,19.3,48,Clear,15.8
+Bhopal,25.2,22,Clear,11.9
+Pimpri-Chinchwad,24.2,39,Clear,9.7
+Patna,22.1,69,Mist,6.1
+Bilaspur,23.1,24,Clear,11.2
+Ludhiana,13.9,92,Partly Cloudy,17.6
+Agra,23.8,31,Partly Cloudy,10.8
+Madurai,28.3,74,Mist,18.4
+Jamshedpur,24.7,29,Clear,3.6
+Nasik,24.0,38,Clear,8.6
+Faridabad,20.2,68,Mist,11.5
+Meerut,20.0,46,Clear,11.9
+Jabalpur,25.3,47,Mist,6.1
+Kalyan,30.2,38,Overcast,3.6
+Vasai-Virar,21.6,65,Partly Cloudy,3.6
+Najafgarh,20.2,68,Mist,17.6
+Varanasi,22.5,30,Clear,4.3
+Srinagar,0.2,99,Moderate or heavy sleet,3.6
+Aurangabad,25.4,41,Mist,7.6
+Dhanbad,23.7,22,Clear,7.2
+Amritsar,16.2,94,Moderate rain,17.3
+Aligarh,22.2,33,Clear,10.8
+Guwahati,21.1,69,Mist,6.1
+Haora,20.9,40,Clear,5.4
+Ranchi,19.3,56,Mist,7.2
+Gwalior,24.6,29,Partly Cloudy,9.7
+Chandigarh,15.3,69,Partly Cloudy,7.2
+Haldwani,16.4,59,Patchy rain nearby,14.8
+Vijayavada,25.4,74,Mist,7.9
+Jodhpur,25.8,21,Partly Cloudy,7.9
+Raipur,25.8,19,Clear,8.3
+Kota,26.3,89,Partly cloudy,9.4
+Bhayandar,30.2,38,Overcast,4.7
+Loni,20.2,68,Mist,14.0
+Ambattur,28.0,74,Mist,10.4
+Salt Lake City,2.3,60,Sunny,4.3
+Bhatpara,25.2,69,Mist,11.5
+Kukatpalli,26.4,54,Clear,7.9
+Muzaffarpur,20.3,31,Clear,5.0
+New Delhi,20.2,68,Mist,14.0
+Tiruvottiyur,28.0,74,Mist,15.1
+Puducherry,25.5,79,Clear,19.4
+Pallavaram,28.0,74,Mist,14.8
+Secunderabad,26.4,54,Clear,5.8
+Shimla,10.1,89,Light drizzle,12.6
+Puri,25.1,79,Mist,15.5
+Shrirampur,25.2,69,Mist,11.2
+Chandannagar,25.2,69,Mist,11.5
+Sultanpur Mazra,22.5,33,Clear,3.6
+Krishnanagar,23.8,38,Clear,6.8
+Barakpur,25.2,69,Mist,11.2
+Bhalswa Jahangirpur,20.5,38,Clear,8.6
+Nangloi Jat,20.2,68,Mist,14.0
+Balasore,23.5,73,Clear,13.0
+Yelahanka,23.3,53,Clear,20.2
+Titagarh,25.2,69,Mist,11.2
+Dam Dam,25.2,69,Mist,10.8
+Bansbaria,25.2,69,Mist,12.2
+Madhavaram,28.0,74,Mist,16.6
+Abbigeri,26.2,35,Clear,12.6
+Baj Baj,25.2,69,Mist,10.4
+Garhi,22.1,53,Partly Cloudy,9.7
+Nerkunram,28.0,74,Mist,13.3
+Kendraparha,24.5,74,Clear,10.1
+Sijua,22.7,24,Clear,4.7
+Manali,-6.1,98,Heavy snow,11.9
+Kankuria,22.3,35,Clear,3.6
+Chakapara,25.2,69,Mist,10.8
+Madipakkam,28.0,74,Mist,14.8
+Sabalpur,14.1,98,Moderate rain,16.6
+Bauria,-9.4,96,Mist,7.9
+Salua,21.7,28,Clear,3.6
+Chik Banavar,23.2,61,Clear,20.5
+Jalhalli,23.2,61,Clear,21.6
+Chinnasekkadu,28.0,74,Mist,16.6
+Nagtala,25.2,69,Mist,9.4
+Pakri,22.5,25,Clear,6.1
+Gundur,27.4,94,Partly cloudy,4.7
+Hariladih,23.4,23,Clear,5.8
+Alawalpur,13.8,92,Light rain,16.9
+Bagalur,23.2,61,Clear,19.8
+Khanpur Zabti,23.3,30,Clear,7.9
+Mahuli,23.2,30,Partly Cloudy,8.6
+Zeyadah Kot,25.2,69,Mist,9.4
+Mirchi,-10.8,82,Clear,11.9
+Sondekoppa,23.2,61,Clear,22.0
+Babura,32.5,10,Sunny,18.4
+Nanmangalam,28.0,74,Mist,14.8
+Taliganja,25.2,69,Mist,9.4
+Belgharia,22.8,34,Clear,5.4
+Kedihati,25.2,69,Mist,9.7
+Simli Murarpur,18.8,53,Partly Cloudy,21.2
+Devanandapur,25.2,69,Mist,10.1
+Tribeni,17.7,42,Clear,9.0
+Nathupur,18.8,54,Partly Cloudy,17.3
+Bali,27.5,78,Partly Cloudy,11.5
+Alija Kotla,7.6,89,Light rain shower,6.1
+Saino,18.6,47,Clear,3.6
+Shekhpura,22.4,35,Clear,7.2
+Andheri,30.2,38,Overcast,5.0
+Narayanpur Kola,21.1,35,Clear,10.8
+Gyan Chak,2.1,81,Clear,16.9
+Santoshpur,25.2,69,Mist,10.4
+Harna Buzurg,25.2,24,Partly Cloudy,5.8
+Sultanpur,24.9,27,Clear,7.2

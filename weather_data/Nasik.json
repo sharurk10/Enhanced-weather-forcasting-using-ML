@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Nasik",
+        "region": "Maharashtra",
+        "country": "India",
+        "lat": 19.9833,
+        "lon": 73.8,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663643,
+        "localtime": "2025-02-27 19:10"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 26.1,
+        "temp_f": 79.0,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 9.4,
+        "wind_kph": 15.1,
+        "wind_degree": 316,
+        "wind_dir": "NW",
+        "pressure_mb": 1013.0,
+        "pressure_in": 29.93,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 30,
+        "cloud": 2,
+        "feelslike_c": 25.4,
+        "feelslike_f": 77.8,
+        "windchill_c": 26.1,
+        "windchill_f": 79.0,
+        "heatindex_c": 25.4,
+        "heatindex_f": 77.8,
+        "dewpoint_c": 7.1,
+        "dewpoint_f": 44.8,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 16.6,
+        "gust_kph": 26.8
+    }
+}

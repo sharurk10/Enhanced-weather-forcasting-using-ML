@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Saino",
+        "region": "Chin State",
+        "country": "Myanmar",
+        "lat": 23.3833,
+        "lon": 93.85,
+        "tz_id": "Asia/Yangon",
+        "localtime_epoch": 1740663692,
+        "localtime": "2025-02-27 20:11"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 20:00",
+        "temp_c": 21.5,
+        "temp_f": 70.6,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 2.2,
+        "wind_kph": 3.6,
+        "wind_degree": 114,
+        "wind_dir": "ESE",
+        "pressure_mb": 1012.0,
+        "pressure_in": 29.89,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 38,
+        "cloud": 0,
+        "feelslike_c": 21.5,
+        "feelslike_f": 70.6,
+        "windchill_c": 21.5,
+        "windchill_f": 70.6,
+        "heatindex_c": 23.8,
+        "heatindex_f": 74.8,
+        "dewpoint_c": 6.7,
+        "dewpoint_f": 44.0,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 2.8,
+        "gust_kph": 4.5
+    }
+}

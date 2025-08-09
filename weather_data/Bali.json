@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Bali",
+        "region": "North Sumatra",
+        "country": "Indonesia",
+        "lat": -0.14,
+        "lon": 98.186,
+        "tz_id": "Asia/Jakarta",
+        "localtime_epoch": 1740663684,
+        "localtime": "2025-02-27 20:41"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 20:30",
+        "temp_c": 27.3,
+        "temp_f": 81.1,
+        "is_day": 0,
+        "condition": {
+            "text": "Partly Cloudy",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/116.png",
+            "code": 1003
+        },
+        "wind_mph": 11.2,
+        "wind_kph": 18.0,
+        "wind_degree": 35,
+        "wind_dir": "NE",
+        "pressure_mb": 1009.0,
+        "pressure_in": 29.81,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 78,
+        "cloud": 40,
+        "feelslike_c": 30.6,
+        "feelslike_f": 87.2,
+        "windchill_c": 27.3,
+        "windchill_f": 81.1,
+        "heatindex_c": 30.6,
+        "heatindex_f": 87.2,
+        "dewpoint_c": 23.2,
+        "dewpoint_f": 73.7,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 14.8,
+        "gust_kph": 23.8
+    }
+}

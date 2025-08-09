@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Krishnanagar",
+        "region": "West Bengal",
+        "country": "India",
+        "lat": 23.4,
+        "lon": 88.5,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740664028,
+        "localtime": "2025-02-27 19:17"
+    },
+    "current": {
+        "last_updated_epoch": 1740663900,
+        "last_updated": "2025-02-27 19:15",
+        "temp_c": 25.5,
+        "temp_f": 77.8,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 3.8,
+        "wind_kph": 6.1,
+        "wind_degree": 173,
+        "wind_dir": "S",
+        "pressure_mb": 1013.0,
+        "pressure_in": 29.91,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 33,
+        "cloud": 0,
+        "feelslike_c": 25.2,
+        "feelslike_f": 77.4,
+        "windchill_c": 25.5,
+        "windchill_f": 77.8,
+        "heatindex_c": 25.2,
+        "heatindex_f": 77.4,
+        "dewpoint_c": 8.1,
+        "dewpoint_f": 46.6,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 8.0,
+        "gust_kph": 12.9
+    }
+}

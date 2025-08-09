@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Abbigeri",
+        "region": "Karnataka",
+        "country": "India",
+        "lat": 15.5833,
+        "lon": 75.7667,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663666,
+        "localtime": "2025-02-27 19:11"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 28.8,
+        "temp_f": 83.9,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 8.3,
+        "wind_kph": 13.3,
+        "wind_degree": 109,
+        "wind_dir": "ESE",
+        "pressure_mb": 1012.0,
+        "pressure_in": 29.88,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 26,
+        "cloud": 2,
+        "feelslike_c": 27.3,
+        "feelslike_f": 81.1,
+        "windchill_c": 28.8,
+        "windchill_f": 83.9,
+        "heatindex_c": 27.3,
+        "heatindex_f": 81.1,
+        "dewpoint_c": 7.2,
+        "dewpoint_f": 45.0,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 15.2,
+        "gust_kph": 24.5
+    }
+}

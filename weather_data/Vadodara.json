@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Vadodara",
+        "region": "Gujarat",
+        "country": "India",
+        "lat": 22.3,
+        "lon": 73.2,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663630,
+        "localtime": "2025-02-27 19:10"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 32.8,
+        "temp_f": 91.0,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 8.7,
+        "wind_kph": 14.0,
+        "wind_degree": 250,
+        "wind_dir": "WSW",
+        "pressure_mb": 1011.0,
+        "pressure_in": 29.86,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 20,
+        "cloud": 11,
+        "feelslike_c": 30.7,
+        "feelslike_f": 87.2,
+        "windchill_c": 32.8,
+        "windchill_f": 91.0,
+        "heatindex_c": 30.7,
+        "heatindex_f": 87.2,
+        "dewpoint_c": 7.3,
+        "dewpoint_f": 45.1,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 15.3,
+        "gust_kph": 24.6
+    }
+}

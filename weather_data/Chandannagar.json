@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Chandannagar",
+        "region": "West Bengal",
+        "country": "India",
+        "lat": 22.8692,
+        "lon": 88.3772,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663652,
+        "localtime": "2025-02-27 19:10"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 28.4,
+        "temp_f": 83.1,
+        "is_day": 0,
+        "condition": {
+            "text": "Mist",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/143.png",
+            "code": 1030
+        },
+        "wind_mph": 2.2,
+        "wind_kph": 3.6,
+        "wind_degree": 123,
+        "wind_dir": "ESE",
+        "pressure_mb": 1013.0,
+        "pressure_in": 29.91,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 51,
+        "cloud": 25,
+        "feelslike_c": 27.8,
+        "feelslike_f": 82.1,
+        "windchill_c": 25.8,
+        "windchill_f": 78.5,
+        "heatindex_c": 25.7,
+        "heatindex_f": 78.2,
+        "dewpoint_c": 9.4,
+        "dewpoint_f": 48.9,
+        "vis_km": 2.8,
+        "vis_miles": 1.0,
+        "uv": 0.0,
+        "gust_mph": 6.7,
+        "gust_kph": 10.8
+    }
+}

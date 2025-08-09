@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Kalyan",
+        "region": "Maharashtra",
+        "country": "India",
+        "lat": 19.25,
+        "lon": 73.15,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663637,
+        "localtime": "2025-02-27 19:10"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 31.2,
+        "temp_f": 88.2,
+        "is_day": 0,
+        "condition": {
+            "text": "Overcast",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/122.png",
+            "code": 1009
+        },
+        "wind_mph": 3.8,
+        "wind_kph": 6.1,
+        "wind_degree": 273,
+        "wind_dir": "W",
+        "pressure_mb": 1010.0,
+        "pressure_in": 29.83,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 41,
+        "cloud": 0,
+        "feelslike_c": 30.7,
+        "feelslike_f": 87.3,
+        "windchill_c": 29.7,
+        "windchill_f": 85.5,
+        "heatindex_c": 29.0,
+        "heatindex_f": 84.2,
+        "dewpoint_c": 12.0,
+        "dewpoint_f": 53.6,
+        "vis_km": 3.0,
+        "vis_miles": 1.0,
+        "uv": 0.0,
+        "gust_mph": 6.6,
+        "gust_kph": 10.7
+    }
+}

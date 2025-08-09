@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Sijua",
+        "region": "Jharkhand",
+        "country": "India",
+        "lat": 23.7833,
+        "lon": 86.3167,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663283,
+        "localtime": "2025-02-27 19:04"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 25.4,
+        "temp_f": 77.8,
+        "is_day": 0,
+        "condition": {
+            "text": "Clear",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/113.png",
+            "code": 1000
+        },
+        "wind_mph": 4.5,
+        "wind_kph": 7.2,
+        "wind_degree": 359,
+        "wind_dir": "N",
+        "pressure_mb": 1013.0,
+        "pressure_in": 29.92,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 19,
+        "cloud": 0,
+        "feelslike_c": 24.1,
+        "feelslike_f": 75.3,
+        "windchill_c": 25.4,
+        "windchill_f": 77.8,
+        "heatindex_c": 24.1,
+        "heatindex_f": 75.3,
+        "dewpoint_c": 0.2,
+        "dewpoint_f": 32.4,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 0.0,
+        "gust_mph": 9.4,
+        "gust_kph": 15.1
+    }
+}

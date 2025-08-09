@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Babura",
+        "region": "Jigawa",
+        "country": "Nigeria",
+        "lat": 12.775,
+        "lon": 9.0178,
+        "tz_id": "Africa/Lagos",
+        "localtime_epoch": 1740663676,
+        "localtime": "2025-02-27 14:41"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 14:30",
+        "temp_c": 33.1,
+        "temp_f": 91.6,
+        "is_day": 1,
+        "condition": {
+            "text": "Sunny",
+            "icon": "//cdn.weatherapi.com/weather/64x64/day/113.png",
+            "code": 1000
+        },
+        "wind_mph": 10.1,
+        "wind_kph": 16.2,
+        "wind_degree": 53,
+        "wind_dir": "NE",
+        "pressure_mb": 1011.0,
+        "pressure_in": 29.86,
+        "precip_mm": 0.0,
+        "precip_in": 0.0,
+        "humidity": 9,
+        "cloud": 4,
+        "feelslike_c": 31.0,
+        "feelslike_f": 87.7,
+        "windchill_c": 33.1,
+        "windchill_f": 91.6,
+        "heatindex_c": 31.0,
+        "heatindex_f": 87.7,
+        "dewpoint_c": -3.3,
+        "dewpoint_f": 26.1,
+        "vis_km": 10.0,
+        "vis_miles": 6.0,
+        "uv": 5.9,
+        "gust_mph": 11.6,
+        "gust_kph": 18.6
+    }
+}

@@ -1,0 +1,47 @@
+{
+    "location": {
+        "name": "Amritsar",
+        "region": "Punjab",
+        "country": "India",
+        "lat": 31.6331,
+        "lon": 74.8656,
+        "tz_id": "Asia/Kolkata",
+        "localtime_epoch": 1740663657,
+        "localtime": "2025-02-27 19:10"
+    },
+    "current": {
+        "last_updated_epoch": 1740663000,
+        "last_updated": "2025-02-27 19:00",
+        "temp_c": 17.1,
+        "temp_f": 62.8,
+        "is_day": 0,
+        "condition": {
+            "text": "Mist",
+            "icon": "//cdn.weatherapi.com/weather/64x64/night/143.png",
+            "code": 1030
+        },
+        "wind_mph": 11.0,
+        "wind_kph": 17.6,
+        "wind_degree": 125,
+        "wind_dir": "SE",
+        "pressure_mb": 1012.0,
+        "pressure_in": 29.88,
+        "precip_mm": 1.96,
+        "precip_in": 0.08,
+        "humidity": 94,
+        "cloud": 100,
+        "feelslike_c": 17.1,
+        "feelslike_f": 62.8,
+        "windchill_c": 13.6,
+        "windchill_f": 56.5,
+        "heatindex_c": 14.8,
+        "heatindex_f": 58.7,
+        "dewpoint_c": 14.5,
+        "dewpoint_f": 58.1,
+        "vis_km": 2.5,
+        "vis_miles": 1.0,
+        "uv": 0.0,
+        "gust_mph": 16.8,
+        "gust_kph": 27.0
+    }
+}
